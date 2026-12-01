@@ -9,3 +9,7 @@ A forecast is a booking scenario. Define its unit before inspecting the history,
 5. For a proposed tour date, intersect the forecast window with the local purchase and attendance windows. Report audience similarity, distance, volume of overlapping confirmed shows, predicted overlap and source coverage separately. Test whether a date move still helps when the prediction fails. Name the official calendar and review trigger.
 
 Use high confidence for verified facts with corroborated identity and date. A stable sequence with sparse backtesting can support moderate confidence in the season while leaving the precise date uncertain. A listing discovered after the cutoff goes into the next forecast revision. Preserve the original scored forecast.
+
+## Recurring events beyond artist tours
+
+For an annual exhibition or conference distinguish the series from its host city. A traveling congress can recur annually but revisit a particular city only every few years. For a festival anchor to the observed rule (such as the first full weekend of a month) if it predicts held-out dates more reliably than elapsed days. For sports separate fixed-league fixtures, unconfirmed opponents and conditional playoff qualification. For theatre distinguish a production's return from a venue's normal seasonal slot. Validate the identity, the recurrence unit and the governing calendar at the original cutoff. Keep the rival event's existence, place, window and production in separate confidence fields where evidence differs.

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Touring Manager AI Skill"
-  short_description: "Plan live tours and forecast competition and ticket demand"
-  default_prompt: "Use $touring-manager-skill to compare touring markets and recommend dates."
+  display_name: "Live Event Intelligence"
+  short_description: "Research event markets, ticket demand, dates and marketing"
+  default_prompt: "Use $live-event-intelligence to compare the launch options for my event."

@@ -11,3 +11,9 @@ Follow with separate tables for historical comparable engagements, currently obs
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 Finish with the single check most likely to reverse the recommendation, the responsible party and the next review date.
+
+## Event decision record
+
+Choose GO, NO-GO, HOLD, KEEP DATE, CHANGE DATE, CHANGE VENUE, CHANGE CITY, CHANGE PRODUCTION, CHANGE PRICING, REDUCE CAPACITY, INCREASE CAPACITY, ADD SECOND SHOW, CANCEL SECOND SHOW, INCREASE MARKETING, REDUCE MARKETING, CHANGE MARKETING STRATEGY or REQUEST MORE DATA. Retain specific touring actions when the brief is route-specific.
+
+Record the recommendation, supporting evidence and observation dates, expected impact, financial impact and currency, risk, confidence level, data limitations and alternative options. Include a review deadline, reversal threshold and evidence owner. Unknown financial impact warrants a stated missing input; use an explicit trade-off for nonprofit events. In a post-event report reconcile actuals before recommending a repeat.

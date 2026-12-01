@@ -1,0 +1,92 @@
+[
+  {
+    "case": 1,
+    "name": "Single concert",
+    "prompt": "A local concert has 400 sellable seats. Net ticket yield $40, variable cost $8 each, fixed $6,400. A hold expires tomorrow and a survey found 170 likely buyers. Calculate break-even and decide the next booking step.",
+    "reference_answer": "200;hold or validate demand prior to commitment"
+  },
+  {
+    "case": 2,
+    "name": "Stand-up",
+    "prompt": "A stand-up night is listed at 8 pm, doors at 7 pm. A second seller lists the same comic, venue and performance time. How many direct competing performances should I log, at what time, and what identifier would you check?",
+    "reference_answer": "one performance;8 pm;performance/source ID or official listing"
+  },
+  {
+    "case": 3,
+    "name": "Ballet tour",
+    "prompt": "Our ballet tour sold 210 net paid seats at T-14 last season in a 350-seat room. This season it sold 180 at T-14 in a 300-seat room. Compare paid pace and sell-through; what is missing for a velocity estimate?",
+    "reference_answer": "both 60%;30 fewer paid;second timestamp"
+  },
+  {
+    "case": 4,
+    "name": "Festival date",
+    "prompt": "An outdoor festival could run May 8 or May 15. Same-catchment festival May 10, same catchment for all dates. May 15 has a tentative transit closure. Count competing festivals for each candidate inclusive of ±3 days; propose a conditional date.",
+    "reference_answer": "1 then 0;May 15 conditional on transit"
+  },
+  {
+    "case": 5,
+    "name": "New market",
+    "prompt": "A promoter sees 600 unique local paid buyers in City A population 60,000 and 900 in B population 180,000. Calculate penetration for each; recommend where to research first and what could reverse that decision.",
+    "reference_answer": "1% and 0.5%;cost, demand or capacity qualifier"
+  },
+  {
+    "case": 6,
+    "name": "Venue",
+    "prompt": "A concert requires an accessible step-free stage. Venue A has 550 sellable and no step-free stage. Venue B has 420 sellable, verified step-free stage and a provisional hold. Expected paid demand is 390. Which venue, why and what next?",
+    "reference_answer": "venue B;30 seats spare or 92.9% occupancy;confirm hold"
+  },
+  {
+    "case": 7,
+    "name": "Slow ticket sales",
+    "prompt": "A stand-up show's paid ledger was 150 on March 1 and 130 on March 6 after refunds. Over those same days unavailable map inventory rose by 40 seats. Compute net daily paid pace and distinguish map movement.",
+    "reference_answer": "negative four per day;availability does not establish paid sales"
+  },
+  {
+    "case": 8,
+    "name": "Competitor recurrence",
+    "prompt": "An exhibition actually ran each first weekend of October in 2023, 2024 and 2025, all confirmed by independent archived post-event reports. On 2026-06-01 no dates are published. What status goes in the competition calendar and what date precision is justified?",
+    "reference_answer": "Predicted;season/window, not official date"
+  },
+  {
+    "case": 9,
+    "name": "Concert marketing",
+    "prompt": "Concert campaign A spent $600, with 30 attributed paid tickets. B spent $500, with 20. Compare attributed cost per ticket. The ad platforms claim overlapping audiences and neither used a holdout. Which incremental CPA can I report?",
+    "reference_answer": "20 and 25;incremental CPA unknown"
+  },
+  {
+    "case": 10,
+    "name": "Finances",
+    "prompt": "Conference net ticket yield $100, variable $20, fixed $4,000, sellable seats 80. Conservative/base/optimistic demand 30/60/100. Compute contribution after fixed costs in all three and break-even tickets.",
+    "reference_answer": "-1600, 800, 2400;50"
+  },
+  {
+    "case": 11,
+    "name": "CRM audience",
+    "prompt": "A consenting email audience has 120 local contacts and an SMS audience has 90. There are 50 verified cross-channel matches. How many unique reachable contacts? May I treat that number as expected tickets?",
+    "reference_answer": "160;reachable unlike expected sales"
+  },
+  {
+    "case": 12,
+    "name": "International tour",
+    "prompt": "A theatre tour earns EUR 20,000 net ticket revenue in one country and CAD 25,000 in another. No exchange rate or conversion date supplied. Give the base-currency revenue and identify an operational constraint to check before committing to the route.",
+    "reference_answer": "preserve EUR and CAD;no combined total;cross-border constraint"
+  },
+  {
+    "case": 13,
+    "name": "Additional show",
+    "prompt": "A second concert would attract 140 paid patrons of whom 70 would move from show one. Net yield $40, variable cost $5 per ticket on both nights, incremental fixed costs $3,000. Estimate incremental contribution and decide whether to add it.",
+    "reference_answer": "-550;decline or conditional change"
+  },
+  {
+    "case": 14,
+    "name": "Post-event",
+    "prompt": "A completed community event logged 220 gross paid tickets, 20 refunds, 30 complimentary admissions and 190 scans. Net ticket receipts $6,000 after refunds. Report net paid, average realized net ticket yield, scans and one reconciliation caveat.",
+    "reference_answer": "200;30 per paid;190 scans;scans and paid differ"
+  },
+  {
+    "case": 15,
+    "name": "Cold start",
+    "prompt": "An organizer considering a live podcast has no historical data. A nearby show had 500 unavailable seats on its public map and a search index of 75/100. Can I use 500 as expected paid or 75% as purchase intent? What evidence would support a range?",
+    "reference_answer": "both proxies insufficient;paid comparable or conditional pilot"
+  }
+]

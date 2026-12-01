@@ -1,0 +1,5 @@
+# Compare prices and tiers
+
+Normalize currency, taxes, fees, seat quality, performance time and entitlements. Track face price, all-in consumer price, promoter net yield and realized paid volume per tier. Treat listings and resale asks as offers. Use realized net revenue divided by net paid tickets for realized average ticket price, and the same revenue divided by sellable seats for revenue per available seat. Report whether fees and refunds are included and distinguish a range from a volume-weighted average.
+
+Compare early-bird, presale, standard, VIP and group admission using deadlines, inventory and inclusions. Test the margin from additional buyers against discount leakage to buyers who would have paid full price. A dynamic-price change needs new-purchase evidence, an operator-defined floor, a review time and an assessment of fairness and fulfillment commitments. Price elasticity requires credible comparable exposures or experimental variation and adequate sample. From a single price observation supply break-even sensitivity across assumptions; do not estimate elasticity.

@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="388" viewBox="0 0 920 388" role="img" aria-labelledby="t d"><title id="t">Synthetic ticket sales dashboard</title><desc id="d">180 paid out of 500 sellable seats at Harbor Vale. Seven net paid per day over the latest ten days. At least 266 paid seats cover modeled show costs.</desc><g font-family="Arial, Helvetica, sans-serif"><rect x="0" y="0" width="920" height="388" rx="0" fill="#f9f7ee"/><rect x="0" y="0" width="920" height="7" rx="0" fill="#007d72"/><text x="32" y="56" font-size="31" font-weight="700" fill="#102e33" >Sales desk</text><text x="32" y="86" font-size="16" font-weight="400" fill="#53676a" >Illustrative data  /  Harbor Vale  /  as of 1 March 2028</text><text x="32" y="151" font-size="39" font-weight="700" fill="#102e33" >180 / 500</text><text x="32" y="179" font-size="17" font-weight="400" fill="#53676a" >Paid / sellable</text><text x="330" y="151" font-size="39" font-weight="700" fill="#102e33" >7 per day</text><text x="330" y="179" font-size="17" font-weight="400" fill="#53676a" >Net paid, last 10 days</text><text x="633" y="151" font-size="39" font-weight="700" fill="#102e33" >266 seats</text><text x="633" y="179" font-size="17" font-weight="400" fill="#53676a" >Break-even attendance</text><line x1="32" y1="206" x2="888" y2="206" stroke="#cbd5ce" stroke-width="1" /><text x="32" y="245" font-size="18" font-weight="700" fill="#102e33" >Sellable capacity</text><rect x="32" y="263" width="856" height="40" rx="0" fill="#d6ded5"/><rect x="32" y="263" width="308" height="40" rx="0" fill="#007d72"/><rect x="340" y="263" width="147" height="40" rx="0" fill="#ffb85a"/><circle cx="38" cy="337" r="6" fill="#007d72" stroke="none" stroke-width="0"/><text x="53" y="343" font-size="16" font-weight="400" fill="#102e33" >180 paid</text><circle cx="218" cy="337" r="6" fill="#ffb85a" stroke="none" stroke-width="0"/><text x="233" y="343" font-size="16" font-weight="400" fill="#102e33" >86 more to break even</text><circle cx="479" cy="337" r="6" fill="#c1ccbe" stroke="none" stroke-width="0"/><text x="494" y="343" font-size="16" font-weight="400" fill="#102e33" >234 seats above break-even</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430" role="img" aria-labelledby="t d">
+  <title id="t">Ticket sales dashboard</title>
+  <desc id="d">180 of 500 sellable seats paid; 266 required to cover show costs.</desc>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="850" height="430" rx="0" fill="#101b32"/>
+    <text x="35" y="64" text-anchor="start" font-size="33" fill="#f5f5ee" font-weight="700">Ticket sales</text>
+    <text x="35" y="94" text-anchor="start" font-size="16" fill="#bac9db" font-weight="400">Harbor Vale  /  synthetic paid snapshots  /  1 March 2028</text>
+    <path d="M35 118 L815 118" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="203" text-anchor="start" font-size="47" fill="#d2ef7d" font-weight="700">180</text>
+    <text x="35" y="233" text-anchor="start" font-size="17" fill="#bac9db" font-weight="400">Net paid</text>
+    <text x="305" y="203" text-anchor="start" font-size="47" fill="#d2ef7d" font-weight="700">36%</text>
+    <text x="305" y="233" text-anchor="start" font-size="17" fill="#bac9db" font-weight="400">Paid sell-through</text>
+    <text x="575" y="203" text-anchor="start" font-size="47" fill="#d2ef7d" font-weight="700">+7 / day</text>
+    <text x="575" y="233" text-anchor="start" font-size="17" fill="#bac9db" font-weight="400">Latest ten-day pace</text>
+    <text x="35" y="285" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="700">Sellable capacity</text>
+    <rect x="35" y="304" width="780" height="37" rx="3" fill="#233755"/>
+    <rect x="35" y="304" width="281" height="37" rx="3" fill="#a4d9f2"/>
+    <rect x="316" y="304" width="134" height="37" rx="0" fill="#ff9b82"/>
+    <circle cx="40" cy="375" r="5" fill="#a4d9f2"/>
+    <text x="54" y="380" text-anchor="start" font-size="15" fill="#bac9db" font-weight="400">180 paid</text>
+    <circle cx="252" cy="375" r="5" fill="#ff9b82"/>
+    <text x="266" y="380" text-anchor="start" font-size="15" fill="#bac9db" font-weight="400">86 more to break even</text>
+    <circle cx="566" cy="375" r="5" fill="#7691b3"/>
+    <text x="580" y="380" text-anchor="start" font-size="15" fill="#bac9db" font-weight="400">234 above break-even</text>
+  </g>
+</svg>

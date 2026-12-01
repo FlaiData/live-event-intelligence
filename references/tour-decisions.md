@@ -28,3 +28,7 @@ Use spend per incremental paid ticket when holdout data permit. Keep platform at
 | HOLD FOR MORE DATA | A missing fact can reverse the decision; specify owner, deadline and threshold |
 
 Label hypothetical alternatives as conditional. Record action, economic or scheduling effect, source IDs, limitations, confidence, reversal threshold and review date for each city.
+
+## National and international itineraries beyond eight stops
+
+Freeze anchor dates, feasibility constraints, setup/strike time, crew rest, border days, dark days, origin and end. Partition the larger candidate set into connected geographic corridors using actual road/rail/air transit windows. Compare corridor sequences, insert flexible cities where the incremental time and contribution are defensible, then try adjacent and two-leg swaps while respecting every fixed hold. Verify each proposed leg and sum daily travel, hotels, currency exposures and idle costs. Show the incumbent, feasible alternative and unresolved holds; this heuristic supplies no certificate of global optimality. The bundled exact solver applies to a small open path with a fixed opener.

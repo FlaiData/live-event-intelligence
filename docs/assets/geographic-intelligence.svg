@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="445" viewBox="0 0 850 445" role="img" aria-labelledby="t d">
+  <title id="t">Synthetic geographic audience map</title>
+  <desc id="d">Of 1,000 fictional registrations, Harbor contributes 42%, Grove 28%, Kiln 19% and North 11%.</desc>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="850" height="445" rx="0" fill="#101b32"/>
+    <text x="35" y="64" text-anchor="start" font-size="33" fill="#f5f5ee" font-weight="700">Geographic audience concentration</text>
+    <text x="35" y="94" text-anchor="start" font-size="16" fill="#bac9db" font-weight="400">Illustrative catchments  /  fictional districts  /  1,000 aggregated registrations</text>
+    <path d="M35 118 L815 118" fill="none" stroke="#233755" stroke-width="1"/>
+    <path d="M 83 212 L 173 162 L 271 185 L 294 263 L 235 325 L 121 306 Z" fill="#a9d17c"/>
+    <text x="189" y="245" text-anchor="middle" font-size="16" fill="#13223c" font-weight="700">Harbor</text>
+    <path d="M 278 179 L 347 142 L 430 168 L 452 242 L 362 272 L 300 260 Z" fill="#88bdd3"/>
+    <text x="369" y="206" text-anchor="middle" font-size="16" fill="#13223c" font-weight="700">Grove</text>
+    <path d="M 299 269 L 363 280 L 446 250 L 463 318 L 411 350 L 281 335 L 242 328 Z" fill="#edac94"/>
+    <text x="357" y="317" text-anchor="middle" font-size="16" fill="#13223c" font-weight="700">Kiln</text>
+    <path d="M 180 151 L 213 130 L 317 125 L 342 136 L 269 179 Z" fill="#b0a6d4"/>
+    <circle cx="542" cy="176" r="7" fill="#a9d17c"/>
+    <text x="560" y="181" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Harbor</text>
+    <text x="804" y="181" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">42%</text>
+    <circle cx="542" cy="222" r="7" fill="#88bdd3"/>
+    <text x="560" y="227" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Grove</text>
+    <text x="804" y="227" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">28%</text>
+    <circle cx="542" cy="268" r="7" fill="#edac94"/>
+    <text x="560" y="273" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Kiln</text>
+    <text x="804" y="273" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">19%</text>
+    <circle cx="542" cy="314" r="7" fill="#b0a6d4"/>
+    <text x="560" y="319" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">North</text>
+    <text x="804" y="319" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">11%</text>
+    <text x="35" y="403" text-anchor="start" font-size="15" fill="#bac9db" font-weight="400">Rounded shares of registered attendees. Map geometry is schematic.</text>
+  </g>
+</svg>

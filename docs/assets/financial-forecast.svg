@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430" role="img" aria-labelledby="t d">
+  <title id="t">Synthetic financial forecast</title>
+  <desc id="d">Three attendance scenarios yield show contributions from a loss of $180 to a gain of $7,500.</desc>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="850" height="430" rx="0" fill="#101b32"/>
+    <text x="35" y="64" text-anchor="start" font-size="33" fill="#f5f5ee" font-weight="700">Financial forecast</text>
+    <text x="35" y="94" text-anchor="start" font-size="16" fill="#bac9db" font-weight="400">Harbor Vale  /  synthetic scenarios  /  USD  /  500 sellable seats</text>
+    <path d="M35 118 L815 118" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="161" text-anchor="start" font-size="16" fill="#bac9db" font-weight="500">Scenario</text>
+    <text x="405" y="161" text-anchor="end" font-size="16" fill="#bac9db" font-weight="500">Paid seats</text>
+    <text x="615" y="161" text-anchor="end" font-size="16" fill="#bac9db" font-weight="500">Net revenue</text>
+    <text x="812" y="161" text-anchor="end" font-size="16" fill="#bac9db" font-weight="500">Contribution</text>
+    <text x="35" y="212" text-anchor="start" font-size="20" fill="#f5f5ee" font-weight="600">Conservative</text>
+    <text x="405" y="212" text-anchor="end" font-size="20" fill="#a4d9f2" font-weight="600">260</text>
+    <text x="615" y="212" text-anchor="end" font-size="20" fill="#f5f5ee" font-weight="600">10,400</text>
+    <text x="812" y="212" text-anchor="end" font-size="20" fill="#ff9b82" font-weight="700">−180</text>
+    <path d="M35 228 L815 228" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="269" text-anchor="start" font-size="20" fill="#f5f5ee" font-weight="600">Base</text>
+    <text x="405" y="269" text-anchor="end" font-size="20" fill="#a4d9f2" font-weight="600">400</text>
+    <text x="615" y="269" text-anchor="end" font-size="20" fill="#f5f5ee" font-weight="600">16,000</text>
+    <text x="812" y="269" text-anchor="end" font-size="20" fill="#d2ef7d" font-weight="700">4,300</text>
+    <path d="M35 285 L815 285" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="326" text-anchor="start" font-size="20" fill="#f5f5ee" font-weight="600">Optimistic</text>
+    <text x="405" y="326" text-anchor="end" font-size="20" fill="#a4d9f2" font-weight="600">500</text>
+    <text x="615" y="326" text-anchor="end" font-size="20" fill="#f5f5ee" font-weight="600">20,000</text>
+    <text x="812" y="326" text-anchor="end" font-size="20" fill="#d2ef7d" font-weight="700">7,500</text>
+    <path d="M35 342 L815 342" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="392" text-anchor="start" font-size="16" fill="#bac9db" font-weight="400">Assumes $40 net per ticket, $8 variable cost per attendee and $8,500 fixed cost.</text>
+  </g>
+</svg>

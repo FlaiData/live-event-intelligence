@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430" role="img" aria-labelledby="t d">
+  <title id="t">Synthetic market opportunity dashboard</title>
+  <desc id="d">Base show contribution in USD ranks Juniper Bay 4400, Harbor Vale 4300, Copper Reach 3980 and Elm Crossing minus 1080.</desc>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="850" height="430" rx="0" fill="#101b32"/>
+    <text x="35" y="64" text-anchor="start" font-size="33" fill="#f5f5ee" font-weight="700">Market opportunity</text>
+    <text x="35" y="94" text-anchor="start" font-size="16" fill="#bac9db" font-weight="400">Synthetic planning data  /  base show contribution, USD  /  1 March 2028</text>
+    <path d="M35 118 L815 118" fill="none" stroke="#233755" stroke-width="1"/>
+    <text x="35" y="171" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Juniper Bay</text>
+    <rect x="300" y="156" width="378.4" height="17" rx="4" fill="#d2ef7d"/>
+    <text x="806" y="171" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">4,400</text>
+    <text x="35" y="230" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Harbor Vale</text>
+    <rect x="300" y="215" width="369.79999999999995" height="17" rx="4" fill="#a4d9f2"/>
+    <text x="806" y="230" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">4,300</text>
+    <text x="35" y="289" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Copper Reach</text>
+    <rect x="300" y="274" width="342.28" height="17" rx="4" fill="#a4d9f2"/>
+    <text x="806" y="289" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">3,980</text>
+    <text x="35" y="348" text-anchor="start" font-size="18" fill="#f5f5ee" font-weight="400">Elm Crossing</text>
+    <rect x="207.12" y="333" width="92.88" height="17" rx="4" fill="#ff9b82"/>
+    <text x="806" y="348" text-anchor="end" font-size="18" fill="#f5f5ee" font-weight="700">-1,080</text>
+    <path d="M300 140 L300 359" fill="none" stroke="#bac9db" stroke-width="1"/>
+    <text x="35" y="397" text-anchor="start" font-size="15" fill="#bac9db" font-weight="400">Show contribution excludes travel and tour overhead.</text>
+  </g>
+</svg>

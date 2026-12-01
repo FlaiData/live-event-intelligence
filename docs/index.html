@@ -1,58 +1,48 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Touring Manager AI Skill | Concert tour planning and ticket sales analysis</title>
-<meta name="description" content="An open-source Agent Skill for tour promoters, booking agents and touring managers. Compare dates, competitor return scenarios, routes and show economics.">
-<link rel="canonical" href="https://flaidata.github.io/touring-manager-skill/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Touring Manager AI Skill">
-<meta property="og:description" content="Plan concert, ballet, theatre and comedy tours with source-linked research and reproducible ticketing analytics.">
-<meta property="og:url" content="https://flaidata.github.io/touring-manager-skill/">
-<meta property="og:image" content="https://flaidata.github.io/touring-manager-skill/assets/social-preview.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="Touring Manager AI Skill. Plan the next touring season.">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
-</head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
-<header>
-<div class="shell nav"><a class="brand" href="./"><img src="assets/logo.svg" alt="" width="36" height="36">Touring Manager AI Skill</a>
-<nav aria-label="Main"><a href="#install">Install</a><a href="#examples">Examples</a><a href="#faq">FAQ</a></nav></div>
-</header>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Event Intelligence | Market research, ticket demand and event marketing</title>
+<meta name="description" content="An open-source AI Agent Skill for event market research, competitor forecasting, audience analysis, ticket sales, marketing and venue economics.">
+<link rel="canonical" href="https://flaidata.github.io/live-event-intelligence/">
+<meta property="og:type" content="website"><meta property="og:title" content="Live Event Intelligence">
+<meta property="og:description" content="Research markets. Predict demand. Plan smarter events. Source-linked analysis for a single event, a venue calendar or an international tour.">
+<meta property="og:url" content="https://flaidata.github.io/live-event-intelligence/">
+<meta property="og:image" content="https://flaidata.github.io/live-event-intelligence/assets/social-preview.png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Live Event Intelligence. Research markets. Predict demand. Plan smarter events.">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Live Event Intelligence","codeRepository":"https://github.com/FlaiData/live-event-intelligence","url":"https://flaidata.github.io/live-event-intelligence/","programmingLanguage":"Python","license":"https://opensource.org/license/mit","description":"Open-source AI Agent Skill for event research, planning, ticketing analytics and marketing intelligence."}</script>
+</head><body>
+<a class="skip" href="#content">Skip to content</a><header><div class="shell nav"><a class="brand" href="./"><img src="assets/logo.svg" alt="" width="36" height="36">Live Event Intelligence</a><nav aria-label="Main"><a href="#examples">Examples</a><a href="#toolkit">Modules</a><a href="#install">Install</a></nav></div></header>
 <main id="content">
 <section class="hero"><div class="shell hero-grid"><div>
-<h1>Plan the next<br>touring season.</h1>
-<p>An open-source AI skill for touring managers, promoters and booking agents deciding where to play, when to hold a date and how many seats a show can support.</p>
-<div class="actions"><a class="button" href="#install">Install the skill</a><a class="link-light" href="https://github.com/FlaiData/touring-manager-skill">View on GitHub ↗</a></div>
-</div>
-<figure class="hero-art"><img src="assets/route-map.svg" width="760" height="448" alt="The synthetic route keeps Harbor Vale first and swaps the next stops, reducing the great-circle distance from 373.9 km to 217.6 km.">
-<figcaption>Route comparison from the synthetic tour brief</figcaption></figure>
-</div></section>
+<h1>Research markets.<br><em>Predict demand.</em><br>Plan smarter events.</h1>
+<p>Turn your AI agent into an event intelligence analyst. Choose dates and venues, find audiences and understand what ticket sales mean for your next decision.</p>
+<div class="actions"><a class="button" href="#install">Install the skill</a><a class="link-light" href="#examples">Explore the examples ↓</a></div></div>
+<figure class="hero-art"><img src="assets/market-opportunity.svg" width="850" height="430" alt="Synthetic market ranking. Juniper Bay has the highest base show contribution at $4,400. Elm Crossing has a $1,080 loss."><figcaption>Synthetic market screen · USD per event</figcaption></figure></div></section>
 <div class="shell body">
-<section class="install" id="install">
-<div><h2>Install &amp; run</h2><p>Use the platform instructions in the release README for Claude Code, Claude Skills or Codex. Review the packaged files before adding the skill to your project.</p>
-<a class="textlink" href="https://github.com/FlaiData/touring-manager-skill#installation">Installation instructions ↗</a></div>
-<div class="demo"><h3>Run the synthetic tour brief</h3><p>From the skill directory with Python 3 installed, run</p>
-<pre tabindex="0"><code>python3 scripts/analyze.py --input examples --as-of 2028-03-01</code></pre>
-<p>Read the report in your terminal. The demonstration runs offline.</p></div>
-</section>
-<section id="examples"><div class="section-head"><h2>Inside a tour brief</h2><a class="textlink" href="https://github.com/FlaiData/touring-manager-skill/blob/main/examples/sample-analysis.md">Read the full example ↗</a></div>
-<div class="gallery"><article><figure><a href="assets/dashboard.svg"><img src="assets/dashboard.svg" width="920" height="388" loading="lazy" alt="Synthetic Harbor Vale show has 180 paid seats out of 500, with 266 seats needed to break even."></a></figure><h3>Test the economics of a venue</h3><p>Track paid velocity, model the attendance needed to break even and inspect the downside before moving a show.</p></article>
-<article><figure><a href="assets/competition-calendar.svg"><img src="assets/competition-calendar.svg" width="760" height="448" loading="lazy" alt="Synthetic March 2028 calendar showing a published Juniper Bay show and a separate two-week predicted Harbor Vale return window."></a></figure><h3>Compare competing dates</h3><p>Reconstruct past tours and backtest a production’s return window. Keep forecasts visibly distinct from published performances.</p></article></div></section>
-<section class="guides"><h2>Field guides</h2>
-<ul><li><a href="https://github.com/FlaiData/touring-manager-skill/blob/main/references/research-methodology.md">Evidence &amp; verification ↗</a><span>Track each claim to its source and observation date.</span></li>
-<li><a href="https://github.com/FlaiData/touring-manager-skill/blob/main/references/recurrence.md">Competitor recurrence ↗</a><span>Build seasonal scenarios from past performances.</span></li>
-<li><a href="https://github.com/FlaiData/touring-manager-skill/blob/main/references/tour-decisions.md">Tour decisions ↗</a><span>Assess market fit, route alternatives, ticket pace and venue costs.</span></li>
-<li><a href="https://github.com/FlaiData/touring-manager-skill/blob/main/references/sources.md">Data sources ↗</a><span>Check source coverage and available access before starting research.</span></li></ul></section>
+<section id="examples"><div class="section-head"><h2>From evidence to a booking decision.</h2><a class="textlink" href="https://github.com/FlaiData/live-event-intelligence/tree/main/examples">Example reports ↗</a></div>
+<p class="lede">The charts below use synthetic data. Each answers a different question an organizer faces before committing money.</p>
+<div class="gallery">
+<article><a class="art" href="assets/dashboard.svg"><img src="assets/dashboard.svg" width="850" height="430" loading="lazy" alt="Paid tickets, sell-through and recent pace for a fictional show."></a><h3>Can the venue break even?</h3><p>Harbor Vale has 180 paid seats and needs 86 more to cover modeled show costs. Compare its recent pace against the remaining sales window.</p></article>
+<article><a class="art" href="assets/competition-calendar.svg"><img src="assets/competition-calendar.svg" width="850" height="476" loading="lazy" alt="Published and predicted competing event dates displayed with distinct markers."></a><h3>Which dates carry competition?</h3><p>Juniper Bay has a published competitor date. Harbor Vale has a return window inferred from earlier seasons. Those signals call for different booking decisions.</p></article>
+<article><a class="art" href="assets/geographic-intelligence.svg"><img src="assets/geographic-intelligence.svg" width="850" height="445" loading="lazy" alt="Fictional map of 1,000 registrations across four audience catchments."></a><h3>Where is the audience?</h3><p>In a separate illustration, 42% of registrations come from Harbor. Test campaign reach and travel time by district before reallocating spend.</p></article>
+<article><a class="art" href="assets/financial-forecast.svg"><img src="assets/financial-forecast.svg" width="850" height="430" loading="lazy" alt="Conservative, base and optimistic attendance scenarios showing revenue and contribution."></a><h3>What happens if demand falls short?</h3><p>At 260 paid admissions, Harbor Vale loses $180. The base case of 400 paid seats generates $4,300 in show contribution.</p></article></div></section>
+<section id="toolkit" class="guides"><h2>Choose modules by decision.</h2>
+<p class="lede">A conference team can test delegate catchment and early-bird conversion. A festival promoter can compare weekends. A touring producer can test whether another stop adds enough incremental demand.</p>
+<div class="gallery"><a class="art" href="assets/architecture.svg"><img src="assets/architecture.svg" width="900" height="532" loading="lazy" alt="Twelve modules span market, competition, prediction, dates, venues, ticketing, audience, marketing, pricing, finance, touring and decisions."></a>
+<a class="art" href="assets/workflow.svg"><img src="assets/workflow.svg" width="900" height="446" loading="lazy" alt="Eight stages from opportunity discovery to post-event analysis and future event planning."></a></div>
+<ul><li><a href="https://github.com/FlaiData/live-event-intelligence/tree/main/references">Research &amp; decision guides ↗</a><span>Load the instructions for the question in front of you.</span></li>
+<li><a href="https://github.com/FlaiData/live-event-intelligence/blob/main/references/sources.md">Source coverage &amp; access ↗</a><span>Distinguish public calendars, authenticated tools and local data imports.</span></li>
+<li><a href="https://github.com/FlaiData/live-event-intelligence/blob/main/examples/sample-analysis.md">Multi-market event brief ↗</a><span>Inspect the calculations behind the sales, calendar and finance examples.</span></li></ul></section>
+<section class="install" id="install"><div><h2>Install &amp; run</h2><p>Start with the published package and use the installation instructions for your agent. The offline example requires local Python and the bundled CSV files.</p>
+<a class="textlink" href="https://github.com/FlaiData/live-event-intelligence#installation">Installation instructions ↗</a></div>
+<div class="demo"><h3>Reproduce the touring example</h3><p>Run this command from the installed skill directory.</p><pre tabindex="0"><code>python3 scripts/analyze.py --input examples --as-of 2028-03-01</code></pre><p>The report includes paid ticket pace, competitive exposure, routing and financial scenarios.</p></div></section>
 <section id="faq" class="faq"><h2>Frequently asked questions</h2>
-<details><summary>Can I use this without a paid ticketing API?</summary><p>Yes. Start with aggregate files or work from public calendars using search tools already available to your agent.</p></details>
-<details><summary>What does a predicted date tell me?</summary><p>It identifies a time window worth checking. Look for a dated primary announcement before treating a return as booked.</p></details>
-<details><summary>How should I read the route comparison?</summary><p>The example compares straight-line distances under a fixed opening market and flexible remaining slots. Check road travel, venue holds, rest and load-in times before changing dates.</p></details>
-<details><summary>Which productions can use the skill?</summary><p>Use it for live music, comedy, ballet, theatre and other performing arts. Supply local data for each production, venue and market.</p></details></section>
-</div></main><footer><div class="shell"><a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28">Touring Manager AI Skill</a><a href="https://github.com/FlaiData/touring-manager-skill/releases">Releases ↗</a></div></footer>
+<details><summary>Can I research a first-time event?</summary><p>Yes. Start with comparable formats, local audience indicators and dated public calendars. Show the range of plausible outcomes and record where the evidence is thin.</p></details>
+<details><summary>Which event types does the skill cover?</summary><p>Concerts, comedy, theatre, ballet, festivals, sports, conferences, exhibitions, cultural and community events, touring productions and other live formats. Adjust the audience unit, sales window and competitor set to the format.</p></details>
+<details><summary>Do I need a paid API?</summary><p>You can use aggregate files and your agent’s existing public search tools. Provider coverage, historical depth and account permissions vary.</p></details>
+<details><summary>How do I interpret unavailable seats?</summary><p>A seat can disappear because of a hold, production block, configuration change or sale. Use paid order or settlement records to report ticket sales.</p></details>
+</section></div></main>
+<footer><div class="shell"><a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28">Live Event Intelligence</a><a href="https://github.com/FlaiData/live-event-intelligence/releases">Releases ↗</a></div></footer>
 </body></html>

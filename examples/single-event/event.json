@@ -1,0 +1,286 @@
+{
+  "event": {
+    "name": "Lumen Hall Showcase",
+    "date": "2028-06-23",
+    "currency": "USD",
+    "fixed_cost": 19400,
+    "demand": [
+      380,
+      510,
+      690
+    ],
+    "source": "fixture-event",
+    "observed": "2028-06-01",
+    "onsale_at": "2027-12-01T10:00:00-06:00",
+    "timezone": "America/Chicago"
+  },
+  "tiers": [
+    {
+      "name": "Stalls",
+      "capacity": 400,
+      "paid": 205,
+      "price": 56,
+      "variable": 9,
+      "observed": "2028-06-01",
+      "source": "fixture-tier-1"
+    },
+    {
+      "name": "Circle",
+      "capacity": 200,
+      "paid": 95,
+      "price": 38,
+      "variable": 6,
+      "observed": "2028-06-01",
+      "source": "fixture-tier-2"
+    }
+  ],
+  "sales": [
+    {
+      "observed": "2027-12-02",
+      "paid": 6,
+      "source": "fixture-early-1"
+    },
+    {
+      "observed": "2027-12-04",
+      "paid": 9,
+      "source": "fixture-early-2"
+    },
+    {
+      "observed": "2027-12-08",
+      "paid": 20,
+      "source": "fixture-early-3"
+    },
+    {
+      "observed": "2027-12-15",
+      "paid": 30,
+      "source": "fixture-early-4"
+    },
+    {
+      "observed": "2027-12-31",
+      "paid": 36,
+      "source": "fixture-early-5"
+    },
+    {
+      "observed": "2028-03-25",
+      "paid": 50,
+      "source": "fixture-checkpoint-1"
+    },
+    {
+      "observed": "2028-04-24",
+      "paid": 120,
+      "source": "fixture-checkpoint-2"
+    },
+    {
+      "observed": "2028-05-24",
+      "paid": 240,
+      "source": "fixture-checkpoint-3"
+    },
+    {
+      "observed": "2028-06-01",
+      "paid": 300,
+      "source": "fixture-checkpoint-4"
+    }
+  ],
+  "dates": [
+    {
+      "date": "2028-06-16",
+      "hold": "Available",
+      "move_cost": 1600,
+      "observed": "2028-06-01",
+      "source": "fixture-hold-1"
+    },
+    {
+      "date": "2028-06-23",
+      "hold": "Held",
+      "move_cost": 0,
+      "observed": "2028-06-01",
+      "source": "fixture-hold-2"
+    },
+    {
+      "date": "2028-07-07",
+      "hold": "Unverified",
+      "move_cost": 900,
+      "observed": "2028-06-01",
+      "source": "fixture-hold-3"
+    }
+  ],
+  "calendar": [
+    {
+      "id": "c01",
+      "name": "Solstice Dance Evening",
+      "start": "2028-06-22",
+      "end": "2028-06-22",
+      "status": "Announced",
+      "observed": "2028-05-19",
+      "source": "fixture-calendar-1"
+    },
+    {
+      "id": "c01",
+      "name": "Solstice Dance Evening",
+      "start": "2028-06-22",
+      "end": "2028-06-22",
+      "status": "Cancelled",
+      "observed": "2028-06-02",
+      "source": "fixture-calendar-late"
+    },
+    {
+      "id": "c02",
+      "name": "Ridge Summer Series",
+      "start": "2028-07-04",
+      "end": "2028-07-09",
+      "status": "Predicted",
+      "observed": "2028-05-22",
+      "source": "fixture-calendar-2"
+    },
+    {
+      "id": "c03",
+      "name": "North Hall Recital",
+      "start": "2028-06-17",
+      "end": "2028-06-17",
+      "status": "Cancelled",
+      "observed": "2028-05-25",
+      "source": "fixture-calendar-3"
+    }
+  ],
+  "audience": [
+    {
+      "area": "Core catchment",
+      "tickets": 180,
+      "observed": "2028-06-01",
+      "source": "fixture-purchaser-areas"
+    },
+    {
+      "area": "Adjacent catchment",
+      "tickets": 85,
+      "observed": "2028-06-01",
+      "source": "fixture-purchaser-areas"
+    },
+    {
+      "area": "Outside catchment",
+      "tickets": 20,
+      "observed": "2028-06-01",
+      "source": "fixture-purchaser-areas"
+    }
+  ],
+  "channels": [
+    {
+      "name": "Paid search",
+      "start": "2028-05-18",
+      "end": "2028-05-31",
+      "spend": 420,
+      "impressions": 24000,
+      "clicks": 600,
+      "attributed_tickets": 35,
+      "incremental_tickets": 20,
+      "lift_basis": "Matched geographic holdout, estimate",
+      "observed": "2028-06-01",
+      "source": "fixture-channel-search"
+    },
+    {
+      "name": "Paid social",
+      "start": "2028-05-18",
+      "end": "2028-05-31",
+      "spend": 600,
+      "impressions": 60000,
+      "clicks": 900,
+      "attributed_tickets": 50,
+      "incremental_tickets": null,
+      "lift_basis": null,
+      "observed": "2028-06-01",
+      "source": "fixture-channel-social"
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Keep remaining prices",
+      "price_delta": 0,
+      "demand_multiplier": 1,
+      "observed": "2028-06-01",
+      "source": "fixture-price-assumptions"
+    },
+    {
+      "name": "Raise remaining prices",
+      "price_delta": 5,
+      "demand_multiplier": 0.88,
+      "observed": "2028-06-01",
+      "source": "fixture-price-assumptions"
+    },
+    {
+      "name": "Reduce remaining prices",
+      "price_delta": -4,
+      "demand_multiplier": 1.14,
+      "observed": "2028-06-01",
+      "source": "fixture-price-assumptions"
+    }
+  ],
+  "second": [
+    {
+      "name": "Conservative",
+      "demand": 145,
+      "diverted": 70,
+      "capacity": 300,
+      "net_price": 46,
+      "variable": 8,
+      "fixed_cost": 5400,
+      "observed": "2028-06-01",
+      "source": "fixture-second-assumption"
+    },
+    {
+      "name": "Base",
+      "demand": 230,
+      "diverted": 75,
+      "capacity": 300,
+      "net_price": 46,
+      "variable": 8,
+      "fixed_cost": 5400,
+      "observed": "2028-06-01",
+      "source": "fixture-second-assumption"
+    },
+    {
+      "name": "Optimistic",
+      "demand": 335,
+      "diverted": 70,
+      "capacity": 300,
+      "net_price": 46,
+      "variable": 8,
+      "fixed_cost": 5400,
+      "observed": "2028-06-01",
+      "source": "fixture-second-assumption"
+    }
+  ],
+  "timed_sales": [
+    {
+      "at": "2027-12-02T10:00:00-06:00",
+      "paid": 6,
+      "observed": "2027-12-02",
+      "source": "fixture-timed-24"
+    },
+    {
+      "at": "2027-12-04T10:00:00-06:00",
+      "paid": 9,
+      "observed": "2027-12-04",
+      "source": "fixture-timed-72"
+    }
+  ],
+  "settlements": [
+    {
+      "paid": 472,
+      "net_revenue": 23584,
+      "variable_cost": 3810,
+      "fixed_cost": 19520,
+      "observed": "2028-06-24",
+      "source": "fixture-final-settlement"
+    }
+  ],
+  "overlap": [
+    {
+      "a": "Core opt-in cohort",
+      "b": "Partner member cohort",
+      "buyers_a": 140,
+      "buyers_b": 82,
+      "shared_buyers": 22,
+      "observed": "2028-06-01",
+      "source": "fixture-consented-overlap"
+    }
+  ]
+}
