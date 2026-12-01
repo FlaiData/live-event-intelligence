@@ -40,3 +40,11 @@ Proposed directory entry:
 ```
 
 When filing, attach the exact tested version, platform evidence and immutable upstream release. Report submitted, accepted and indexed as separate outcomes.
+
+## Release distribution record
+
+The published repository was fetched by Skills CLI 1.9.1. Listing the repository returned one installable skill. A direct check of the corresponding Skills.sh web listing displayed a missing-skill message, so directory indexing remains unverified.
+
+The [NodeGenie directory submission](https://github.com/nodegenie/awesome-agent-skills/issues/25) uses its public repository-submission template. Acceptance is pending maintainer review.
+
+Composio restricts pull-request creation to collaborators. The [prepared contribution](https://github.com/ComposioHQ/awesome-claude-skills/compare/master...FlaiData:awesome-claude-skills:grib/touring-manager-skill) remains available for inspection. No pull request was created there.
