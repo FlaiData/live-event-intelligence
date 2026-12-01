@@ -16,7 +16,7 @@ For an immediate offline example, run this from the installed skill directory wi
 python3 scripts/analyze.py --input examples --as-of 2028-03-01
 ```
 
-[Read the example report](examples/sample-analysis.md) · [Prepare your own CSVs](examples/README.md)
+[Read the example report](examples/sample-analysis.md) · [See the ten-task benchmark](references/benchmark.md) · [Prepare your own CSVs](examples/README.md)
 
 ## Installation
 

@@ -1,5 +1,7 @@
 # Release candidate validation
 
+[Read the paired ten-scenario benchmark](benchmark.md) for individual decisions, score definitions, timings, conflicting exploratory results and limitations.
+
 ## Runtime checks
 
 | Host or interface | Observed result |
