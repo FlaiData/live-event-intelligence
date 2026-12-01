@@ -1,0 +1,11 @@
+# Forecast an unannounced competitor return
+
+A forecast is a booking scenario. Define its unit before inspecting the history, for example one production returning to one catchment during a specified season. Identify changes of presenter, format, audience or route direction that could break comparability.
+
+1. Reconstruct the historical sequence by season, production, market, venue and performance date. Group multi-night engagements into visits. Preserve source IDs for every visit. Keep cancelled, postponed and unverified performances outside the observed-return series.
+2. Compare annual, seasonal, multi-year and irregular patterns. Examine both the same venue and the wider market. Record years with adequate coverage and no observed visit separately from years with missing coverage. Count supporting seasons, gaps and direction of neighboring stops. An annual festival slot may explain venue recurrence without predicting the same production.
+3. Fit the simplest defensible interval to prior visits. State the forecast window, spread of observed gaps, inclusion rule, earliest observation that supported it and cases that would invalidate it. With a single gap, present a potential scenario. If the next expected window passed without adequate coverage, investigate the gap before projecting additional cycles.
+4. Backtest chronologically. At each cutoff, use only records observable by then, predict the next window, then reveal held-out outcomes. Report test count, hits, absolute date errors and misses against a same-season-last-year baseline. Report false alarms only where archives cover non-return seasons. Small samples justify qualitative confidence, not calibrated probabilities.
+5. For a proposed tour date, intersect the forecast window with the local purchase and attendance windows. Report audience similarity, distance, volume of overlapping confirmed shows, predicted overlap and source coverage separately. Test whether a date move still helps when the prediction fails. Name the official calendar and review trigger.
+
+Use high confidence for verified facts with corroborated identity and date. A stable sequence with sparse backtesting can support moderate confidence in the season while leaving the precise date uncertain. A listing discovered after the cutoff goes into the next forecast revision. Preserve the original scored forecast.

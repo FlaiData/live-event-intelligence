@@ -1,0 +1,5 @@
+city,role,show_date,latitude,longitude,capacity,demand_low,demand_base,demand_high,net_price,variable_cost,fixed_cost,currency,observed,source
+Harbor Vale,scheduled,2028-03-20,39.0,-101.0,500,260,400,550,40,8,8500,USD,2028-03-01,fixture-plan-01
+Juniper Bay,scheduled,2028-03-23,40.8,-100.0,400,300,460,580,45,9,10000,USD,2028-03-01,fixture-plan-02
+Elm Crossing,scheduled,2028-03-26,39.5,-100.7,600,140,240,420,36,8,7800,USD,2028-03-01,fixture-plan-03
+Copper Reach,candidate,2028-03-29,41.2,-99.7,350,180,305,410,42,6,7000,USD,2028-03-01,fixture-plan-04

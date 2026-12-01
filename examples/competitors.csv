@@ -1,0 +1,11 @@
+production,city,event_date,status,observed,source
+Paper Lantern,Harbor Vale,2024-03-18,Confirmed,2024-03-19,fixture-archive-01
+Paper Lantern,Harbor Vale,2025-03-20,Confirmed,2025-03-21,fixture-archive-02
+Paper Lantern,Harbor Vale,2026-03-17,Confirmed,2026-03-18,fixture-archive-03
+Paper Lantern,Harbor Vale,2027-03-19,Confirmed,2027-03-20,fixture-archive-04
+Paper Lantern,Juniper Bay,2024-03-25,Confirmed,2024-03-26,fixture-archive-05
+Paper Lantern,Juniper Bay,2025-03-27,Confirmed,2025-03-28,fixture-archive-06
+Paper Lantern,Juniper Bay,2026-03-24,Confirmed,2026-03-25,fixture-archive-07
+Paper Lantern,Juniper Bay,2027-03-26,Confirmed,2027-03-27,fixture-archive-08
+Paper Lantern,Juniper Bay,2028-03-25,Announced,2028-02-19,fixture-calendar-01
+Citrine Revue,Elm Crossing,2028-03-27,Cancelled,2028-02-01,fixture-calendar-02
