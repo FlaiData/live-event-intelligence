@@ -41,6 +41,8 @@ For personal installation substitute the personal destination from the table. In
 
 **Claude Agent Skills.** Download `touring-manager-skill.zip` from the release assets. In Claude, enable code execution and upload the ZIP under Customize → Skills. Organization policy may control availability. For other hosts that implement Agent Skills, put the folder in that host's documented skill directory. See the [Claude upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Agent Skills specification](https://agentskills.io/specification) and [runtime test record](references/validation.md).
 
+For the Claude API, upload the custom skill to your workspace using the Skills API, then reference its custom skill ID and version in the Messages container with code execution enabled. This release was tested in the CLIs. API and Claude web provisioning are documented separately. [Anthropic API guide](https://platform.claude.com/docs/en/build-with-claude/skills-guide)
+
 ## Decisions you can bring
 
 | Ask | What to expect |
